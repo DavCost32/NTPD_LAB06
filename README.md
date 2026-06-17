@@ -174,7 +174,7 @@ git branch -M main
 Dodanie zdalnego repozytorium:
 
 ```bash
-git remote add origin https://github.com/LOGIN/ML-CI-CD.git
+git remote add origin https://github.com/DavCost32/NTPD_LAB06.git
 ```
 
 Wysłanie projektu na GitHub:
